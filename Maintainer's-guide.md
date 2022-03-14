@@ -1,16 +1,52 @@
 # Delivery
 * The complete code shall be delivered (including the templates, which are not on GitHub).
-* Credentials of Heroku (for deployment) and MongoDB Atlas (for database) shall be delivered.  
+* Credentials of Heroku (for deployment) and MongoDB Atlas (for the database) shall be delivered.  
 
-# !!!IMPORTANT!!!
+# IMPORTANT
 * The app, as delivered, can be reached at [https://test-distinguisher.herokuapp.com/](https://test-distinguisher.herokuapp.com/). 
 * Right now the data entered by the users are saved at a free MongoDB Atlas account, and the URI is hardcoded in `server.js`. You need to change it when you use a different database.  
 
 # Architecture 
 ![](https://github.com/RuilinYang-beta/LufthansaTechnik_Process_Distinguisher_Web/blob/image/images/architecture1.png?raw=true)
-1. When the app is started, the frontend request several template-related data. 
-2 & 3. The server wrangles the data (more on this later) and sent it to the frontend. 
+
+[1] When the app is started, the frontend request several template-related data.   
+[2 & 3] The server wrangles the data (more on this later) and sent it to the frontend. 
 ![](https://github.com/RuilinYang-beta/LufthansaTechnik_Process_Distinguisher_Web/blob/image/images/architecture2_database.png?raw=true)
-4. When the user finished all selection, the result is sent to the server and stored in the database.
+[4] When the user finished all selection, the result is sent to the server and stored in the database.
 
 # Deployment & Database
+
+## Deployment 
+As delivered, the app is deployed on a free plan of Heroku. 
+
+Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud.
+
+The details of the free plan can be found [here](https://www.heroku.com/pricing).
+
+## Database
+As delivered, the app uses a free plan of MongoDB Atlas for the database. 
+
+MongoDB Atlas is a fully-managed cloud database that handles all the complexity of deploying, managing, and healing your deployments on the cloud service provider of your choice (AWS, Azure, and GCP).
+
+The details of the free plan can be found [here](https://www.mongodb.com/pricing?_ga=2.67851350.697789386.1647248474-1894383574.1645785345&_gac=1.117420404.1647260534.Cj0KCQjwz7uRBhDRARIsAFqjulmXTmirdhlor25SD4fTGjPJywthrm9YJvp1sS5kzh3Aay6KGNqQwZgaAn2WEALw_wcB).
+
+# Confidentiality (of the template)
+* The templates are stored as a file on the server. It is shipped with the delivered code, but hidden from GitHub. 
+  * Another option might be to store the templates in database, so it is protected by the credentials of database. However, this way it is less intuitive to inspect the templates, and harder to change it. 
+
+# How to change the templates
+In the delivered code, the templates are in the file `model/templates.js`. There, the two core elements are `phases` and `templates`: 
+* `phases` is an array of phase names, they are declared as `const` variable to ensure the phase name is `phases` and in `templates` are the same.
+* `templates` is an array of template objects, which follows a certain structure (more on this below) and make use of the phase name in `phases`. 
+
+You only need to change this file. In other files, you might see `phaseCenteredTemplates`, that is simply obtained from `templates` and `phases` for the easy of frontend to display tasks by phase. 
+
+
+# Important data format 
+In the folder `dev_ds`, there are sample data to demonstrate the data structures for your conveniences. The most important ones are: 
+* `template.js`: the template for maintainers. 
+* `resultVerbose.js`: the verbose version of user's selection, includes every task and a flag to mark them as chosen or not; also includes user's comments if any. 
+* `resultConcise.js`: the concise version of user's selection, only include the overlapping task count per phase per template, and the overlapping fractions accordingly. 
+More info can be found in the comments of these files. 
+
+
