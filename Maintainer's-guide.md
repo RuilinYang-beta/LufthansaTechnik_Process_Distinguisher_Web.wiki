@@ -15,6 +15,7 @@
 [4] When the user finished all selection, the result is sent to the server and stored in the database.
 
 # Deployment & Database
+Right now the app is making use of free plans of cloud platforms. You can change/upgrade them as needed.
 
 ## Deployment 
 As delivered, the app is deployed on a free plan of Heroku. 
