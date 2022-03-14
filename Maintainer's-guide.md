@@ -39,14 +39,14 @@ In the delivered code, the templates are in the file `model/templates.js`. There
 * `phases` is an array of phase names, they are declared as `const` variable to ensure the phase name is `phases` and in `templates` are the same.
 * `templates` is an array of template objects, which follows a certain structure (more on this below) and make use of the phase name in `phases`. 
 
-You only need to change this file. In other files, you might see `phaseCenteredTemplates`, that is simply obtained from `templates` and `phases` for the easy of frontend to display tasks by phase. 
+You only need to change this file. In other files, you might see `phaseCenteredTemplates`, which is simply derived from `templates` and `phases` for the easy of frontend to display tasks by phase. 
 
 
 # Important data format 
-In the folder `dev_ds`, there are sample data to demonstrate the data structures for your conveniences. The most important ones are: 
+In the folder `dev_ds/`, there are dummy data to demonstrate the data structures for your convenience. The most important ones are: 
 * `template.js`: the template for maintainers. 
 * `resultVerbose.js`: the verbose version of user's selection, includes every task and a flag to mark them as chosen or not; also includes user's comments if any. 
-* `resultConcise.js`: the concise version of user's selection, only include the overlapping task count per phase per template, and the overlapping fractions accordingly. 
+* `resultConcise.js`: the concise version of user's selection, only including the overlapping task count per phase per template, and the overlapping fractions accordingly. 
 More info can be found in the comments of these files. 
 
 
