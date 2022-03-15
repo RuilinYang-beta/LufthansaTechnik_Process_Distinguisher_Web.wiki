@@ -1,5 +1,5 @@
 # Delivery
-* The complete code shall be delivered (including the templates, which are NOT on GitHub).
+* The complete code shall be delivered (including the real templates, which are NOT on GitHub).
 * Credentials of Heroku (for deployment) and MongoDB Atlas (for the database) shall be delivered.  
 
 # IMPORTANT
@@ -35,7 +35,7 @@ MongoDB Atlas is a fully-managed cloud database that handles all the complexity 
 [A basic video tutorial that I found helpful](https://www.youtube.com/watch?v=2QQGWYe7IDU)
 
 # Confidentiality (of the template)
-* The templates are stored as a file on the server. It is shipped with the delivered code, but hidden from GitHub. 
+* The real templates are stored as a file on the server. It is shipped with the delivered code. On GitHub is a template with randomly generated dummy data.
   * Another option might be to store the templates in database, so it is protected by the credentials of database. However, this way it is less intuitive to inspect the templates, and harder to change it. 
 
 # How to change the templates
