@@ -22,14 +22,17 @@ As delivered, the app is deployed on a free plan of Heroku.
 
 Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud.
 
-The details of the free plan can be found [here](https://www.heroku.com/pricing).
+[Documentation of Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs)  
+[Details of the free plan](https://www.heroku.com/pricing)
 
 ## Database
 As delivered, the app uses a free plan of MongoDB Atlas for the database. 
 
 MongoDB Atlas is a fully-managed cloud database that handles all the complexity of deploying, managing, and healing your deployments on the cloud service provider of your choice (AWS, Azure, and GCP).
 
-The details of the free plan can be found [here](https://www.mongodb.com/pricing?_ga=2.67851350.697789386.1647248474-1894383574.1645785345&_gac=1.117420404.1647260534.Cj0KCQjwz7uRBhDRARIsAFqjulmXTmirdhlor25SD4fTGjPJywthrm9YJvp1sS5kzh3Aay6KGNqQwZgaAn2WEALw_wcB).
+[Documentation of MongoDB](https://docs.mongodb.com/guides/?_ga=2.168655078.697789386.1647248474-1894383574.1645785345&_gac=1.54410586.1647260534.Cj0KCQjwz7uRBhDRARIsAFqjulmXTmirdhlor25SD4fTGjPJywthrm9YJvp1sS5kzh3Aay6KGNqQwZgaAn2WEALw_wcB)  
+[Details of the free plan](https://www.mongodb.com/pricing?_ga=2.67851350.697789386.1647248474-1894383574.1645785345&_gac=1.117420404.1647260534.Cj0KCQjwz7uRBhDRARIsAFqjulmXTmirdhlor25SD4fTGjPJywthrm9YJvp1sS5kzh3Aay6KGNqQwZgaAn2WEALw_wcB)  
+[A basic video tutorial that I found helpful](https://www.youtube.com/watch?v=2QQGWYe7IDU)
 
 # Confidentiality (of the template)
 * The templates are stored as a file on the server. It is shipped with the delivered code, but hidden from GitHub. 
