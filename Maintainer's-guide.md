@@ -3,8 +3,8 @@
 * Credentials of Heroku (for deployment) and MongoDB Atlas (for the database) shall be delivered.  
 
 # IMPORTANT
-* The app, with dummy data can be reached at [https://presentation-distinguisher.herokuapp.com/](https://presentation-distinguisher.herokuapp.com/). 
-* The app with real sensitive data is delivered separately.   
+* The app, with dummy data, can be reached at [https://presentation-distinguisher.herokuapp.com/](https://presentation-distinguisher.herokuapp.com/). The result data of the dummified version is NOT recorded in the database.
+* The app with real sensitive data is delivered separately. The result of the app with the real data is recorded in the database.  
 * Right now the data entered by the users are saved at a free MongoDB Atlas account, and the URI is hardcoded in `server.js`. You need to change it when you use a different database.  
 
 # Architecture 
